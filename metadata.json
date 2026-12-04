@@ -1,0 +1,6 @@
+{
+  "name": "Tasklist",
+  "description": "A clean, modern To-Do List web application with localStorage persistence and inline task editing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
